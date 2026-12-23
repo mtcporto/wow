@@ -23,7 +23,7 @@
     "node": "24.x"
   },
   "dependencies": {
-    "next": "16.4.2",
+    "next": "16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "server-only": "^0.0.1",
@@ -37,6 +37,9 @@
     "eslint": "^9.39.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.71.1"
+    "typescript-eslint": "8.75.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   }
 }
